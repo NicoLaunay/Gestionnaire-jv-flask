@@ -1,0 +1,21 @@
+button {
+    background-color: blueviolet;
+    color: white;
+    padding: 1px 10px;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: rgb(169, 94, 240);
+    color: white;
+    padding: 1px 10px;
+}
+
+.entry {
+    display: inline-block;
+    /* width: 100px; */
+}
+
+.col > * {
+    display: block;
+}
+

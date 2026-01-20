@@ -1,0 +1,52 @@
+{% extends "base.html"%}
+{% block content %}
+<form method="POST" action="{{ url_for('add_entry_post') }}">
+    <div class="entry col">
+        <label for="name">Titre</label>
+        <input id="name" name="name" type="text">
+    </div>
+    
+    <div class="entry col">
+        <label for="genre">Genre</label>
+        <input id="genre" name="genre" type="text">
+    </div>
+
+    <div class="entry col">
+        <label for="year">Année de sortie</label>
+        <input id="year" name="year" type="number">
+    </div>
+
+    <div class="entry col">
+        <label for="platforms">Plate-formes</label>
+        <div id="platforms" name="platforms" class="col">
+            <div>
+                <input type="checkbox" id="pc" name="pc" unchecked />
+                <label for="pc">PC</label>
+            </div>
+            <div>
+                <input type="checkbox" id="ps" name="ps" unchecked />
+                <label for="ps">Playstation</label>
+            </div>
+            <div>
+                <input type="checkbox" id="xbox" name="xbox" unchecked />
+                <label for="xbox">Xbox</label>
+            </div>
+            <div>
+                <input type="checkbox" id="nintendo" name="nintendo" unchecked />
+                <label for="nintendo">Nintendo</label>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="entry col">
+        <label for="status">Statut</label>
+        <div id="status">
+            <input type="checkbox" id="played" name="played" unchecked />
+            <label for="played">Joué</label>
+        </div>
+    </div>
+    
+    <button type="submit">Ajouter</button>
+</form>
+{% endblock %}
